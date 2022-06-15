@@ -1,7 +1,5 @@
 This roadmap is just a guideline and **NOT** a guarantee that all of these features will make it into the package.
 
-_Up to date as of 15.06.2022_
-
 ## Done
 ### Version 0.1.0-pre.1
 - Solid, unlit shader (3D)
