@@ -23,6 +23,7 @@ If you have a feature request you can [create a feature request](https://github.
 ## In Progress
 - Strikethrough text support
 - Underline text support
+- Face texture support
 - Documentation
 - UI shader
 
