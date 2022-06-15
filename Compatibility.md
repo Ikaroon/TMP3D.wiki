@@ -13,4 +13,4 @@
 Note: Support for OpenGLES2 is currently **NOT** planned.
 
 If the shader doesn't work for a compatible combination try to reimport the shader file first!
-When the issue persists contact me or [create a bug report](https://github.com/Ikaroon/TMP3D/issues/new/choose) on Github!
+When the issue persists contact me or [create a bug report](https://github.com/Ikaroon/TMP3D/issues/new?assignees=&labels=&template=bug_report.md&title=) on Github!
